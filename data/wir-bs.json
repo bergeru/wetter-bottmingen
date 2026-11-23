@@ -5,12 +5,12 @@
     "bidPricePoint": 485.000000,
     "inIndex": [
       {
-        "isin": "CH0213109793",
-        "name": "OTC-X Premium"
-      },
-      {
         "isin": "CH0017915718",
         "name": "OTC-X Banken"
+      },
+      {
+        "isin": "CH0213109793",
+        "name": "OTC-X Premium"
       },
       {
         "isin": "CH0039576860",
@@ -45,15 +45,11 @@
     },
     {
       "period": 365,
-      "lowPrice": 479.000000,
+      "lowPrice": 481.000000,
       "highPrice": 498.000000
     }
   ],
   "history": [
-    {
-      "date": "2025-11-21",
-      "price": 479.000000
-    },
     {
       "date": "2025-11-28",
       "price": 479.000000
