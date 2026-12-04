@@ -35,13 +35,13 @@
   "highLow": [
     {
       "period": 7,
-      "lowPrice": null,
-      "highPrice": null
+      "lowPrice": 490.000000,
+      "highPrice": 490.000000
     },
     {
       "period": 30,
       "lowPrice": 483.000000,
-      "highPrice": 485.000000
+      "highPrice": 490.000000
     },
     {
       "period": 365,
@@ -257,6 +257,10 @@
     {
       "date": "2026-11-27",
       "price": 485.000000
+    },
+    {
+      "date": "2026-12-04",
+      "price": 490.000000
     }
   ]
 }
