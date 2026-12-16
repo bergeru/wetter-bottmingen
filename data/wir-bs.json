@@ -9,12 +9,12 @@
         "name": "OTC-X Banken"
       },
       {
-        "isin": "CH0213109793",
-        "name": "OTC-X Premium"
-      },
-      {
         "isin": "CH0039576860",
         "name": "OTC-X Liquidity"
+      },
+      {
+        "isin": "CH0213109793",
+        "name": "OTC-X Premium"
       },
       {
         "isin": "CH0017915726",
