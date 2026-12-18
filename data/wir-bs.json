@@ -35,8 +35,8 @@
   "highLow": [
     {
       "period": 7,
-      "lowPrice": null,
-      "highPrice": null
+      "lowPrice": 490.000000,
+      "highPrice": 490.000000
     },
     {
       "period": 30,
